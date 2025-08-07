@@ -1,0 +1,34 @@
+# Laravel (in src/)
+src/vendor/
+src/node_modules/
+src/public/storage
+src/public/hot
+src/public/build
+src/storage/*.key
+src/storage/pail/
+src/.env
+src/.env.*
+src/.phpunit.cache
+src/.phpunit.result.cache
+src/.phpactor.json
+src/auth.json
+src/Homestead.json
+src/Homestead.yaml
+
+# IDE / エディタ設定
+.idea/
+.vscode/
+.fleet/
+.zed/
+.DS_Store
+Thumbs.db
+
+# npm / vite
+npm-debug.log
+
+# Nova admin panel
+src/.nova/
+
+# その他
+.env                 # ルートに置く場合も念のため除外
+.env.example         # ← 入れる（除外しないように注意！）
